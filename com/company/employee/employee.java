@@ -1,9 +1,9 @@
 package com.company.employee;
 public class employee {
-    int empid;
-    String name;
-    String dept;
-    double sal;
+    public int empid;
+    public String name;
+    public String dept;
+    public double sal;
     public employee(int id, String n, String d, double s) {
         empid=id;
         name=n;
